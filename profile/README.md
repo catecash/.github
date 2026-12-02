@@ -42,10 +42,10 @@ Follow the [public roadmap board](https://github.com/orgs/catecash/projects/1) f
 
 | Roadmap item | Status |
 | --- | --- |
-| iOS app and App Store approval | Todo |
-| Wallet gateway: Zaino reliability and exact balances | Todo |
-| Operations, security, and release readiness | Todo |
-| Catecash token design and implementation | Todo |
+| iOS app and App Store approval | In Progress |
+| Wallet gateway: Zaino reliability and exact balances | Done |
+| Operations, security, and release readiness | Done |
+| Catecash token design and implementation | In Progress |
 | DEX swap for the Catecash token | Todo |
 | Other wallets: Android, desktop, and browser extensions | Todo |
 | Fixed-rate Catecash ↔ Solana Catecoin swap | Todo |
