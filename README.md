@@ -6,6 +6,8 @@ This repository contains the [Catecash organization profile](profile/README.md) 
 
 The [project plan](PROJECT-PLAN.md) tracks completed work, open release gates, and next milestones across the Catecash repositories.
 
+The organization profile summarizes the [public Catecash Roadmap](https://github.com/orgs/catecash/projects/1). The **Refresh public roadmap** workflow updates it daily or on demand from the Actions tab. Run `python3 scripts/sync-roadmap.py` from this repository to preview a refresh locally.
+
 Artwork is copied from the [Catecash website](https://catecash.com/) so both pages share the same visual identity. Keep the profile current as the project develops.
 
 ## Mainnet announcement

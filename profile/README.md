@@ -12,6 +12,8 @@
     &nbsp; · &nbsp;
     <a href="https://github.com/catecash/zebra">Explore the development fork</a>
     &nbsp; · &nbsp;
+    <a href="https://github.com/orgs/catecash/projects/1">Roadmap</a>
+    &nbsp; · &nbsp;
     <a href="https://github.com/catecash/.github/blob/main/PROJECT-PLAN.md">Project plan</a>
     &nbsp; · &nbsp;
     <a href="https://x.com/catecash">Follow on X</a>
@@ -31,6 +33,30 @@ Browser extension wallet developed.
 Cross-chain swaps are next. Or maybe we just chill and let the network grow.
 
 **Cate > Doge. Cash > Coin.**
+
+## Catecash roadmap
+
+Follow the [public roadmap board](https://github.com/orgs/catecash/projects/1) for item details. This summary mirrors the board’s statuses and refreshes daily.
+
+<!-- ROADMAP:START -->
+
+| Roadmap item | Status |
+| --- | --- |
+| iOS app and App Store approval | Todo |
+| Wallet gateway: Zaino reliability and exact balances | Todo |
+| Operations, security, and release readiness | Todo |
+| Catecash token design and implementation | Todo |
+| DEX swap for the Catecash token | Todo |
+| Other wallets: Android, desktop, and browser extensions | Todo |
+| Fixed-rate Catecash ↔ Solana Catecoin swap | Todo |
+| Service monitoring and alerting | Todo |
+| Cloud GPU mining for demand spikes | Todo |
+| Network and peer health monitoring | Todo |
+| Catecash mining pool | Todo |
+| Wallet-signed website login and identity | Todo |
+| Typed and validated node-to-node messages | Todo |
+
+<!-- ROADMAP:END -->
 
 ## The idea
 
