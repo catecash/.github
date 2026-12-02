@@ -65,7 +65,8 @@ This is the cross-repository plan. Detailed gates remain in the [mainnet checkli
 - [x] Verify that the mainnet pool issues work and accepts shares from the Catecash GPU Miner.
 - [x] Reconcile one mainnet pool payout from accepted shares through miner credits to its on-chain transaction. The project operator confirmed completion on 2026-12-02 Pacific time.
 - [ ] Reconcile accepted shares and credits under both pool plans against on-chain payouts. Verify signer isolation, payout receipts, outage and reorg recovery, and complete an independent ledger audit.
-- [ ] Check explorer, gateway, website, faucet and monitoring externally. Use the website [deployment guide](https://github.com/catecash/website/blob/main/docs/deployment.md) for each dev → test → main promotion. Keep the faucet closed until its signer and abuse controls are tested.
+- [ ] Check explorer, gateway, website and monitoring externally. Use the website [deployment guide](https://github.com/catecash/website/blob/main/docs/deployment.md) for each dev → test → main promotion.
+- [x] Verify the public faucets end to end. On 2026-12-02 Pacific time, one public website claim of 0.1 CATE completed and confirmed on the matching chain for [devnet](https://catecash.com/faucet/devnet/), [testnet](https://catecash.com/faucet/testnet/) and [mainnet](https://faucet.catecash.com/). All three public faucet configurations reported claims enabled. See the [launch announcement](https://github.com/catecash/.github/discussions/6) and [website release commit](https://github.com/catecash/website/commit/7d70cd86dae6794a38c5317b262b58bbb8224fee).
 
 ### 5. Prepare the digital asset store
 
