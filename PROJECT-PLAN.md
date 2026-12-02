@@ -1,6 +1,6 @@
 # Catecash project plan
 
-**Updated:** 2026-11-26 Pacific time; incorporates incident evidence recorded on 2026-11-27 UTC.
+**Updated:** 2026-12-01 Pacific time.
 **Release status:** The mainnet candidate is mining with public peers, explorer, and wallet gateways. The formal reviewed public release decision remains **NO-GO**. Running services and merged code do not by themselves close release gates.
 
 This is the cross-repository plan. Detailed gates remain in the [mainnet checklist](https://github.com/catecash/zebra/blob/main/docs/catecash/mainnet-checklist.md), [wallet plan](https://github.com/catecash/zebra/blob/main/docs/catecash/wallet-plan.md), [pool plan](https://github.com/catecash/catecash-gpu-miner/blob/main/POOL_PLAN.md), and [swap steps](https://github.com/catecash/catecash-bridge/blob/main/docs/solana-swap-implementation-steps.md). Some older plans still describe the state before mining began; reconcile their status text against dated evidence without marking unproven gates complete.
@@ -12,6 +12,7 @@ This is the cross-repository plan. Detailed gates remain in the [mainnet checkli
 3. Open independent mining with observable node agreement and a pool whose shares, allocations, and payouts can be independently reconciled.
 4. Explorer, indexer, gateways, website, and monitoring that avoid key exposure and privileged public RPC. Hosted services run in containers; server secrets are read-only mounts outside build contexts.
 5. A separately reviewed native CATE ↔ Solana USDC market. No production swap or bridge is live.
+6. A Catecash digital asset store with wallet-based Web3 sign-in.
 
 *Done* below means the bounded result has evidence. *In progress* means code or a rehearsal exists while the release gate remains open. There is no committed launch date while critical gates remain open.
 
@@ -27,10 +28,11 @@ This is the cross-repository plan. Detailed gates remain in the [mainnet checkli
 | Browser wallets | In progress | Chrome, Brave, Firefox, and Safari alpha forks exist. [Chrome Ironwood support](https://github.com/catecash/catecash-chrome-wallet/commit/6fb7f32) is committed; [external reward shielding is held](https://github.com/catecash/catecash-chrome-wallet/commit/3a77707) until backup is ready. [Website downloads](https://github.com/catecash/website) identify alpha packages. | Clean-profile recovery of both accounts, funded mainnet sends and shielding, reorg behavior, platform packaging, review. |
 | Desktop wallet | In progress | [Zingo PC Catecash branding](https://github.com/catecash/zingo-pc/commit/52f5e7e9) is committed. | Pin and rebuild the Catecash engine; pass funded wallet and release tests on selected desktop targets. |
 | Explorer and web | In progress | CateScan has [supply/cadence](https://github.com/catecash/catescan/commit/f339173), a [hash-rate chart](https://github.com/catecash/catescan/commit/2dbb621), and [shielded pool display](https://github.com/catecash/catescan/commit/a3cf078). The website has network and wallet pages and a [pool development page](https://github.com/catecash/website/commit/4020c4e). | Compare explorer figures with independent nodes; align public claims with candidate/release status; promote website changes through dev → test → main checks. |
-| Solo miners and pool | In progress | [Apple Silicon miner](https://github.com/catecash/catecash-gpu-miner/commit/d08e0d0), [Windows OpenCL miner](https://github.com/catecash/catecash-pc-gpu-miner/commit/a61cb59), and a [closed coordinator with encrypted operator wallet setup](https://github.com/catecash/catecash-gpu-miner/commit/3493f5d) exist. The prototype ledger does not prove public payouts. | Share verification, per-plan accounting, reconciliation, isolated signer, receipts, multiple-worker and reorg/outage rehearsal. |
-| Monitoring | In progress | The [integrity auditor](https://github.com/catecash/catecash-integrity-auditor/commit/995afdf) records observed forks and disagreement; [miner concentration monitoring](https://github.com/catecash/catecash-integrity-auditor/commit/af727c8) is containerized. | Independent host, alert/retention policy, tested outage/divergence/recovery. The auditor is not a consensus validator. |
+| Solo miners and pool | Mainnet shares verified | The [Catecash GPU Miner](https://github.com/catecash/catecash-gpu-miner) submitted accepted shares to the public mainnet pool on 2026-12-01 Pacific time. The endpoint reported both enabled and paused states during checks. See the [pool guide](https://catecash.com/pool/) for rules and the [live status](https://pool.catecash.com/v1/status) before starting. | Reconcile a payout from accepted shares through credits to an on-chain transaction. Complete signer isolation, multi-worker and recovery rehearsals, and independent ledger review. |
+| Monitoring and chain audit | Snapshot audit passed | On 2026-12-01 Pacific time, two mainnet nodes agreed at their highest shared scanned height, 26,935, and the structural audit flagged no chain or reported supply anomalies. A fresh, offline Zebra verifier with later checkpoints disabled replayed through height 26,951, including 124 non-coinbase transactions, and matched both nodes at the snapshot. | Publish dated audit evidence, rehearse outage and divergence alerts, and complete an independent implementation or consensus review. |
 | Solana swap | In progress | [Design and local HTLC proof](https://github.com/catecash/catecash-bridge/commit/3680bee) are committed. Local devnet CATE claim/refund and Solana local-validator mock-USDC escrow were rehearsed. | Adversarial program tests, wallet Trade and recovery flows, measured timeout margin, independent review, limited public test. |
 | Catecash token design and implementation | DevNet testing | The token implementation is deployed to DevNet, where testing is underway. | Record DevNet test results and resolve any findings before advancing toward mainnet. |
+| Digital asset store | Planned | The launch plan includes a digital asset catalog and Web3 sign-in with a wallet-signed challenge. | Define the first catalog and checkout flow. Verify wallet sign-in, session handling, checkout, and asset delivery in a test environment before launch. |
 
 ## Critical path and evidence gates
 
@@ -58,10 +60,16 @@ This is the cross-repository plan. Detailed gates remain in the [mainnet checkli
 ### 4. Open participation and services
 
 - [ ] Publish node and miner releases with hashes, source provenance, peer diversity and independent sync instructions.
-- [ ] Complete pool Equihash share validation, proportional/PPLNS rules, accounting replay, chain reconciliation, signer isolation, payout receipts, outage/reorg tests and independent ledger audit. Publish fees and payout floors before public miners join.
+- [x] Verify that the mainnet pool issues work and accepts shares from the Catecash GPU Miner.
+- [ ] Reconcile accepted shares and credits under both pool plans against on-chain payouts. Verify signer isolation, payout receipts, outage and reorg recovery, and complete an independent ledger audit.
 - [ ] Check explorer, gateway, website, faucet and monitoring externally. Use the website [deployment guide](https://github.com/catecash/website/blob/main/docs/deployment.md) for each dev → test → main promotion. Keep the faucet closed until its signer and abuse controls are tested.
 
-### 5. Develop the optional market
+### 5. Prepare the digital asset store
+
+- [ ] Define the launch catalog, checkout, and how a purchased asset is delivered or made available to the buyer.
+- [ ] Test Web3 sign-in with a domain-bound, single-use wallet challenge, expiry, and logout. Verify the checkout and delivery flow in a test environment before launch.
+
+### 6. Develop the optional market
 
 - [ ] Finish Solana exact-mint escrow and claim/refund tests; freeze program ID, upgrade authority, token mint, fees and deadlines.
 - [ ] Add browser Trade and durable CATE HTLC recovery, with client verification of both chains. Rehearse stopped services, delayed confirmations, reorgs and both claim/refund outcomes.
@@ -73,7 +81,7 @@ This is the cross-repository plan. Detailed gates remain in the [mainnet checkli
 | --- | --- | --- |
 | Candidate mainnet public release | NO-GO | Launch checklist, independent review, signed artifacts and operator sign-off. |
 | Final network/address parameters | Candidate values | Versioned contract and cross-component positive/negative vectors. |
-| Public pool fee, payout floor and cadence | Pool closed | Published rules, payout reconciliation and approved signer design. |
+| Public pool fee, payout floor and cadence | [Rules published](https://catecash.com/pool/#rewards). Availability follows the [live pool status](https://pool.catecash.com/v1/status). | Reconciled on-chain payout and approved signer design. |
 | Browser mainnet spending/external shielding | Alpha restrictions | Funded recovery/send tests and security review. |
 | Production Solana program and deadlines | No public swaps | Audit, measured timing margin and outage/recovery report. |
 
