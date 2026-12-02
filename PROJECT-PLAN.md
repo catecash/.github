@@ -1,7 +1,7 @@
 # Catecash project plan
 
-**Updated:** 2026-12-01 Pacific time.
-**Release status:** The mainnet candidate is mining with public peers, explorer, and wallet gateways. The formal reviewed public release decision remains **NO-GO**. Running services and merged code do not by themselves close release gates.
+**Updated:** 2026-12-02 Pacific time.
+**Release status:** The project operator confirmed mainnet sign-off on 2026-12-02 Pacific time. Mainnet is mining with public peers, an explorer, and wallet gateways. Supporting release evidence and follow-up checks are tracked below.
 
 This is the cross-repository plan. Detailed gates remain in the [mainnet checklist](https://github.com/catecash/zebra/blob/main/docs/catecash/mainnet-checklist.md), [wallet plan](https://github.com/catecash/zebra/blob/main/docs/catecash/wallet-plan.md), [pool plan](https://github.com/catecash/catecash-gpu-miner/blob/main/POOL_PLAN.md), and [swap steps](https://github.com/catecash/catecash-bridge/blob/main/docs/solana-swap-implementation-steps.md). Some older plans still describe the state before mining began; reconcile their status text against dated evidence without marking unproven gates complete.
 
@@ -20,10 +20,10 @@ This is the cross-repository plan. Detailed gates remain in the [mainnet checkli
 
 | Workstream | Status | Evidence of work completed | Next acceptance milestone |
 | --- | --- | --- | --- |
-| Chain and peering | In progress | [Zebra network support](https://github.com/catecash/zebra/commit/d2eb0577f), [public bootstrap peers](https://github.com/catecash/zebra/commit/9edd1939b), [verified seeds](https://github.com/catecash/zebra/commit/005c3c1b4), and a [settled height-8000 checkpoint](https://github.com/catecash/zebra/commit/03e621bd5) are committed. Private mining began 2026-11-24 UTC; public peers and mining followed. | Frozen consensus contract, high-supply live checks, independent review, reproducible release and signed GO. |
+| Chain and peering | In progress | [Zebra network support](https://github.com/catecash/zebra/commit/d2eb0577f), [public bootstrap peers](https://github.com/catecash/zebra/commit/9edd1939b), [verified seeds](https://github.com/catecash/zebra/commit/005c3c1b4), and a [settled height-8000 checkpoint](https://github.com/catecash/zebra/commit/03e621bd5) are committed. Private mining began 2026-11-24 UTC; public peers and mining followed. | Frozen consensus contract, high-supply live checks, independent review, and reproducible release artifacts. |
 | Network incident and health | In progress | The local 2026-11-26/27 UTC incident report records a competing branch near height 8985, delayed convergence, checkpoint deployment to five RPC nodes and three seeds, and concentrated payouts from the operator's own GPU miner. An incorrect temporary P2P block was reversed. | Diagnose propagation delay and concentration; test reorg and outage response; keep independent tip/supply monitoring. |
 | Wallet gateway | Complete | [Zaino Catecash indexing](https://github.com/catecash/zaino/commit/2ac8f4c5) and [Docker secret exclusion](https://github.com/catecash/zaino/commit/2879e888) are committed. The [hosted candidate record](https://github.com/catecash/zebra/blob/main/docs/catecash/mainnet-hosted-candidate.md) records checks for mainnet chain identity, wide-zero balance, TLS wallet access, and blocked `SubmitBlock`. | Monitor sustained sync and balance accuracy on the current chain. |
-| Operations, security, and release readiness | Complete | The project team marked this [roadmap milestone](https://github.com/orgs/catecash/projects/1) complete. | Track the formal mainnet release decision using the release gates below. |
+| Operations, security, and release readiness | Complete | The project team marked this [roadmap milestone](https://github.com/orgs/catecash/projects/1) complete. | Track release evidence and operational follow-up below. |
 | Wallet engine and iOS | Awaiting App Store approval | The iOS app has been submitted to Apple for App Store review. [Zingolib Catecash support](https://github.com/catecash/zingolib/commit/ed64e1189) and the [maturity correction](https://github.com/catecash/zingolib/commit/a04206112) are committed. [Mobile integration](https://github.com/catecash/zingo-mobile/commit/df8841663) exists. An operator iPhone received a confirmed 4,999.99985000 CATE sweep, and a separate beta passed focused tests. | Record Apple's review outcome and continue clean-device restore, funded send, wrong-chain, and reorg tests. |
 | Browser wallets | In progress | Chrome, Brave, Firefox, and Safari alpha forks exist. [Chrome Ironwood support](https://github.com/catecash/catecash-chrome-wallet/commit/6fb7f32) is committed; [external reward shielding is held](https://github.com/catecash/catecash-chrome-wallet/commit/3a77707) until backup is ready. [Website downloads](https://github.com/catecash/website) identify alpha packages. | Clean-profile recovery of both accounts, funded mainnet sends and shielding, reorg behavior, platform packaging, review. |
 | Desktop wallet | In progress | [Zingo PC Catecash branding](https://github.com/catecash/zingo-pc/commit/52f5e7e9) is committed. | Pin and rebuild the Catecash engine; pass funded wallet and release tests on selected desktop targets. |
@@ -37,6 +37,8 @@ This is the cross-repository plan. Detailed gates remain in the [mainnet checkli
 ## Critical path and evidence gates
 
 ### 1. Stabilize the running candidate
+
+- [x] Record the operator’s mainnet sign-off on 2026-12-02 Pacific time.
 
 - [ ] Publish a sanitized dated report with exact node versions, genesis/checkpoint hashes, peer observations, tip agreement, supply and incident follow-up. Keep host credentials and private operational details out of Git.
 - [ ] Investigate the height-8985 propagation delay and 91–94% recent block payout concentration. Payout-address share is not a direct hash-power measurement. Document an evidence-based response threshold.
@@ -79,7 +81,7 @@ This is the cross-repository plan. Detailed gates remain in the [mainnet checkli
 
 | Decision | Current default | Closing evidence |
 | --- | --- | --- |
-| Candidate mainnet public release | NO-GO | Launch checklist, independent review, signed artifacts and operator sign-off. |
+| Mainnet sign-off | Done | Operator confirmation on 2026-12-02 Pacific time. Track the launch checklist, independent review, and signed artifacts in the release gates above. |
 | Final network/address parameters | Candidate values | Versioned contract and cross-component positive/negative vectors. |
 | Public pool fee, payout floor and cadence | [Rules published](https://catecash.com/pool/#rewards). Availability follows the [live pool status](https://pool.catecash.com/v1/status). | Reconciled on-chain payout and approved signer design. |
 | Browser mainnet spending/external shielding | Alpha restrictions | Funded recovery/send tests and security review. |
