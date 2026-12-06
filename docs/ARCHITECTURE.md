@@ -2,7 +2,9 @@
 
 **Status:** conceptual architecture. The standing-sale transaction flow is a local prototype, not a deployed trading service.
 
-Arrows point from a consumer to a service it uses. The Catecash node has no runtime dependency on the other components.
+## Logical architecture
+
+Arrows point from a consumer to a dependency. The Catecash node has no runtime dependency on the other components.
 
 ```mermaid
 flowchart LR
@@ -17,6 +19,40 @@ flowchart LR
   W -->|token balance, history, and tip| R
   W -->|offer and partial-signature flow| D
 ```
+
+The node validates the native chain independently. The token indexer reads that chain and omits invalid OP_RETURN token operations from derived balances and counts; their raw transactions remain. The DEX reads the relay's advisory token view and node chain data, coordinates a standing offer and both parties' signatures, then submits only a complete native transaction. The wallet reviews the relay source, indexed tip, and trade terms before its owner signs.
+
+## Proposed physical service layout
+
+This diagram shows separate service boundaries and network access, **not** a decision about physical hosts. It is a proposed layout; standing-sale support is not deployed.
+
+```mermaid
+flowchart LR
+  subgraph NS[Node service]
+    N[Catecash node]
+    C[(Chain database)]
+    N --> C
+  end
+  subgraph TS[Token service]
+    I[Private token indexer]
+    R[Public read-only relay API]
+    R -->|reads derived state| I
+  end
+  subgraph DS[DEX service]
+    D[Offer listing and transaction coordinator]
+  end
+  subgraph UD[User device]
+    W[Wallet]
+  end
+  I -->|private chain access| N
+  D -->|advisory token view| R
+  D -->|chain access and final broadcast| N
+  W -->|offers and partial signatures| D
+  W -->|token view and indexed tip| R
+  W -->|native chain access| N
+```
+
+The private indexer depends only on node chain data. The public relay API serves that indexer's results; it does not validate blocks or independently decide token balances. The DEX and wallet may use a chosen relay instance, and anyone can run one. The node continues to operate if the token or DEX services are unavailable. Service boundaries do not require separate machines; host placement remains undecided.
 
 ## Responsibilities
 
