@@ -6,6 +6,12 @@ This repository contains the organization profile and roadmap sync. Start with [
 
 Read [README](README.md), [CONTRIBUTING.md](CONTRIBUTING.md), and the public [profile](profile/README.md).
 
+## Local project test wallets
+
+The OpenZcash workspace keeps three reusable Catecash project test wallets in `../../.local/catecash-test-wallets/` (relative to this repository). Read `../../.local/catecash-test-wallets/README.md` before using them. Use the `devnet/` wallet for local Devnet development, `testnet/` for public Testnet checks, and `mainnet/` for carefully scoped Mainnet checks. Match the wallet to its network when opening it. These fixtures are separate from older `~/.catecash` fixtures and `wallet-vault`.
+
+This local directory must stay outside Git and Docker build contexts. Never commit wallet files, recovery words, keys, passwords, or other wallet material. If the directory is absent on a different machine, ask the project owner for access to the fixtures.
+
 ## Working with Codex, step by step
 
 Keep each ChatGPT request focused on one outcome. Review the result before sending the next request. Avoid long prompts that bundle unrelated tasks or many instructions.
