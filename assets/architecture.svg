@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+  <title id="title">Catecash architecture: node, token relay, DEX, and wallet</title>
+  <desc id="desc">A conceptual system map. The Catecash node independently validates the native chain. A private indexer reads canonical chain data and a public read-only relay serves derived token information. The DEX uses advisory token information and broadcasts complete signed transactions through the node. The wallet uses the node, relay, and DEX, with signatures controlled by the user. Standing-sale DEX support is a local prototype.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#0b1626"/>
+      <stop offset="1" stop-color="#102a35"/>
+    </linearGradient>
+    <linearGradient id="node" x2="1" y2="1">
+      <stop stop-color="#163947"/>
+      <stop offset="1" stop-color="#13313f"/>
+    </linearGradient>
+    <linearGradient id="token" x2="1" y2="1">
+      <stop stop-color="#1c3d3e"/>
+      <stop offset="1" stop-color="#173235"/>
+    </linearGradient>
+    <linearGradient id="dex" x2="1" y2="1">
+      <stop stop-color="#3b3441"/>
+      <stop offset="1" stop-color="#2c2a3c"/>
+    </linearGradient>
+    <linearGradient id="wallet" x2="1" y2="1">
+      <stop stop-color="#333b39"/>
+      <stop offset="1" stop-color="#273536"/>
+    </linearGradient>
+    <marker id="arrowMint" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M2 2 10 6 2 10" fill="none" stroke="#65ddc4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrowGold" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M2 2 10 6 2 10" fill="none" stroke="#f4cb7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrowCoral" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M2 2 10 6 2 10" fill="none" stroke="#f6a48e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <style>
+      text{font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+      .eyebrow{font-size:13px;font-weight:800;letter-spacing:3px;fill:#76e1cb}
+      .headline{font-size:39px;font-weight:800;letter-spacing:-1.4px;fill:#f5f5e9}
+      .intro{font-size:16px;fill:#a9c1c1}
+      .number{font-size:13px;font-weight:800;letter-spacing:2px;fill:#8aadb0}
+      .name{font-size:27px;font-weight:800;fill:#faf8ec}
+      .detail{font-size:15px;fill:#c2d3ce}
+      .micro{font-size:13px;font-weight:700;letter-spacing:1.1px;fill:#91c9bc}
+      .label{font-size:13px;font-weight:700;fill:#f4f3e5}
+    </style>
+  </defs>
+
+  <rect width="1280" height="760" rx="28" fill="url(#bg)"/>
+  <path d="M0 152H1280M0 674H1280" stroke="#31505a" opacity=".65"/>
+  <g opacity=".15" stroke="#78cfc1" fill="none">
+    <circle cx="1070" cy="380" r="315"/><circle cx="1070" cy="380" r="265"/><circle cx="1070" cy="380" r="215"/>
+    <path d="M35 625Q425 460 740 740M140 -40Q540 300 1000 5"/>
+  </g>
+
+  <text x="62" y="48" class="eyebrow">CATECASH / SYSTEM MAP</text>
+  <text x="62" y="98" class="headline">One chain. Independent token views.</text>
+  <text x="62" y="128" class="intro">The node is the base layer; token services and trading sit around it.</text>
+  <rect x="952" y="32" width="266" height="36" rx="18" fill="#263c43" stroke="#52766d"/>
+  <circle cx="972" cy="50" r="5" fill="#f4cb7d"/>
+  <text x="987" y="55" class="micro" fill="#f4dfb2">CONCEPTUAL ARCHITECTURE</text>
+
+  <!-- Connection paths sit beneath the cards. Arrowheads point to the dependency or recipient. -->
+  <path d="M382 310H456" fill="none" stroke="#65ddc4" stroke-width="3" marker-end="url(#arrowMint)"/>
+  <path d="M780 272 C820 272 817 258 842 258" fill="none" stroke="#65ddc4" stroke-width="3" marker-end="url(#arrowMint)"/>
+  <path d="M780 393 C810 393 812 503 842 503" fill="none" stroke="#65ddc4" stroke-width="3" marker-end="url(#arrowMint)"/>
+  <path d="M1058 417V361" fill="none" stroke="#f4cb7d" stroke-width="3" marker-end="url(#arrowGold)"/>
+  <path d="M1014 180 C1000 130 594 145 300 215" fill="none" stroke="#f6a48e" stroke-width="3" marker-end="url(#arrowCoral)"/>
+  <path d="M862 578 C730 653 366 657 227 488" fill="none" stroke="#f4cb7d" stroke-width="3" marker-end="url(#arrowGold)"/>
+
+  <g>
+    <rect x="62" y="214" width="320" height="275" rx="23" fill="url(#node)" stroke="#5dc9b6" stroke-width="2"/>
+    <circle cx="102" cy="257" r="18" fill="#62dec5"/><path d="M94 257h16M102 249v16" stroke="#123f42" stroke-width="3" stroke-linecap="round"/>
+    <text x="132" y="263" class="number">01 / BASE LAYER</text>
+    <text x="88" y="317" class="name">Catecash node</text>
+    <text x="88" y="350" class="detail">Validates the native chain</text>
+    <text x="88" y="374" class="detail">and ordinary CATE transfers.</text>
+    <path d="M88 397H356" stroke="#477477"/>
+    <text x="88" y="428" class="micro">CAN RUN INDEPENDENTLY</text>
+    <text x="88" y="455" class="detail">No token balance ledger.</text>
+  </g>
+  <g>
+    <rect x="456" y="214" width="324" height="275" rx="23" fill="url(#token)" stroke="#5cc7ad" stroke-width="2"/>
+    <circle cx="496" cy="257" r="18" fill="#66d6b3"/><path d="M488 253h16M488 260h16" stroke="#21403c" stroke-width="3" stroke-linecap="round"/>
+    <text x="526" y="263" class="number">02 / TOKEN VIEW</text>
+    <text x="482" y="317" class="name">Indexer + relay</text>
+    <text x="482" y="350" class="detail">Private indexer interprets</text>
+    <text x="482" y="374" class="detail">OP_RETURN records.</text>
+    <path d="M482 397H754" stroke="#53776d"/>
+    <text x="482" y="428" class="micro">PUBLIC READ-ONLY API</text>
+    <text x="482" y="455" class="detail">Derived state, history, tip.</text>
+  </g>
+  <g>
+    <rect x="842" y="180" width="376" height="181" rx="23" fill="url(#dex)" stroke="#e8a28d" stroke-width="2"/>
+    <circle cx="882" cy="222" r="18" fill="#f3a58d"/><path d="m875 222 5-5 5 5 5-5M875 228h14" stroke="#473b43" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="912" y="228" class="number">03 / TRADE COORDINATION</text>
+    <text x="868" y="279" class="name">DEX</text>
+    <text x="868" y="311" class="detail">Offers, trade terms, partial signatures.</text>
+    <text x="868" y="337" class="micro" style="fill:#f4b09d">LOCAL STANDING-SALE PROTOTYPE</text>
+  </g>
+  <g>
+    <rect x="842" y="417" width="376" height="181" rx="23" fill="url(#wallet)" stroke="#ecc77b" stroke-width="2"/>
+    <circle cx="882" cy="459" r="18" fill="#f2ca79"/><rect x="873" y="453" width="18" height="13" rx="3" fill="none" stroke="#4a4236" stroke-width="2.5"/><circle cx="886" cy="460" r="1.5" fill="#4a4236"/>
+    <text x="912" y="465" class="number">04 / USER CONTROL</text>
+    <text x="868" y="516" class="name">Wallet</text>
+    <text x="868" y="548" class="detail">Checks source, indexed tip and terms.</text>
+    <text x="868" y="574" class="micro" style="fill:#f2d99e">USER REVIEWS + SIGNS</text>
+  </g>
+
+  <rect x="389" y="281" width="62" height="25" rx="12" fill="#183a42"/><text x="400" y="298" class="label">chain</text>
+  <rect x="785" y="226" width="56" height="25" rx="12" fill="#19343d"/><text x="797" y="243" class="label">view</text>
+  <rect x="783" y="440" width="58" height="25" rx="12" fill="#19343d"/><text x="794" y="457" class="label">token</text>
+  <rect x="1069" y="376" width="124" height="25" rx="12" fill="#363440"/><text x="1081" y="393" class="label">offers + signs</text>
+  <rect x="490" y="144" width="174" height="25" rx="12" fill="#2e3540"/><text x="503" y="161" class="label">complete signed tx</text>
+  <rect x="474" y="622" width="206" height="25" rx="12" fill="#293a3a"/><text x="487" y="639" class="label">native CATE + chain access</text>
+
+  <circle cx="64" cy="711" r="5" fill="#65ddc4"/><text x="79" y="716" class="detail">Token information is advisory; users choose which relay to trust.</text>
+  <text x="1218" y="716" text-anchor="end" class="micro">NODE VALIDATION STAYS INDEPENDENT</text>
+</svg>

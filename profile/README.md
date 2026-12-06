@@ -69,19 +69,7 @@ Catecash pairs ongoing miner rewards with Equihash proof of work and Zcash-deriv
 
 See the [conceptual architecture](../docs/ARCHITECTURE.md) for responsibilities and trust boundaries.
 
-```mermaid
-flowchart LR
-  N[Catecash node<br/>canonical chain and native CATE]
-  R[Token indexer and relay API<br/>derived balances and history]
-  D[DEX<br/>standing offers and signature coordination]
-  W[Wallet<br/>reviews and signs]
-  R -->|reads chain data| N
-  D -->|queries token view| R
-  D -->|submits fully signed transaction| N
-  W -->|chain access and broadcast| N
-  W -->|checks token view and freshness| R
-  W -->|reviews offers and signs| D
-```
+![Conceptual Catecash architecture showing an independent node, token indexer and relay, prototype DEX, and user-controlled wallet](../assets/architecture.svg)
 
 The **node** independently validates and serves the native chain and ordinary CATE transactions. It does not depend on the indexer, DEX, or wallet, and never consults token balances to validate blocks. The open-source **token indexer** reads node chain data, interprets OP_RETURN records, excludes invalid token operations from derived balances and counts, and serves token history and indexed-tip freshness. Invalid token records remain in the raw chain transaction. The public read-only **relay API** forwards the indexer's results; it is not itself the token validator. Anyone may run an independent instance.
 
