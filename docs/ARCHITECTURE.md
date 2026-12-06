@@ -66,6 +66,12 @@ The private indexer depends only on node chain data. The public relay API serves
 
 **Wallet.** Full token trading uses node chain data, a selected relay's token view, and DEX offers. The wallet shows the trade terms, relay source, and indexed tip before its owner chooses whether to sign. Ordinary CATE sends and receives can continue through the node when the relay or DEX is unavailable.
 
+## Nonfunctional requirement: build input integrity
+
+Every downloaded package or other build input must pass cryptographic integrity verification **before** it is used in a build. Use locked dependency resolution and the package manager's integrity checks: verify Rust registry crates against the checksums in `Cargo.lock`, and JavaScript packages against the integrity entries in the committed lockfile. This also applies to iOS inputs, including CocoaPods and Swift Package Manager dependencies, binary frameworks, and downloaded build artifacts: verify their downloaded bytes against package-manager integrity metadata or a pinned cryptographic digest. A version or URL alone is insufficient. For direct artifact downloads, pin an expected SHA-256 digest in reviewed build configuration and compare it with the downloaded bytes. Missing integrity metadata, an unexpected lockfile change during the build, or a checksum mismatch must stop the build; do not fall back to an unverified mirror or package.
+
+Record the verified input/lockfile provenance and the resulting artifact digest with each release candidate. Before deployment, check that provenance record and verify that the artifact to deploy has the recorded digest; deploy only that verified artifact. This requirement covers inputs consumed to create or deploy executable artifacts, not ordinary chain, relay, DEX, or other application data fetched at runtime.
+
 ## Trust and failure boundary
 
 A properly completed, jointly signed native transaction includes the CATE payment and exact OP_RETURN bytes together. The node accepts or rejects that native transaction as a whole. It does **not** guarantee that a relay will regard the token transfer as valid. A stale or incorrect token view can make a native payment confirm while the proposed token action has no effect. Wallets should show unavailable or stale token data as such, and users may consult an independent relay before signing. Relay or DEX failure does not stop node validation or ordinary CATE use.

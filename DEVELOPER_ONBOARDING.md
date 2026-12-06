@@ -29,6 +29,8 @@ A useful prompt is: “In this repository, change [specific behavior] on [networ
 
 `python3 scripts/sync-roadmap.py` for roadmap changes; inspect the generated diff.
 
+For release builds, follow the [cross-project build input integrity requirement](docs/ARCHITECTURE.md#nonfunctional-requirement-build-input-integrity): verify locked Cargo and JavaScript dependencies, iOS dependencies and downloaded build artifacts, and pinned SHA-256 downloads before use, then check the recorded input provenance and artifact digest before deployment. Treat missing or mismatched integrity as a failed build or promotion.
+
 For changes that depend on a running node, browser, GPU, or external service, also exercise the affected flow in a local or test environment and note its version and configuration. A documentation-only change needs a link and command review.
 
 ## Naming conventions

@@ -61,6 +61,7 @@ This is the cross-repository plan. Detailed gates remain in the [mainnet checkli
 
 ### 4. Open participation and services
 
+- [ ] Enforce the [build input integrity requirement](docs/ARCHITECTURE.md#nonfunctional-requirement-build-input-integrity) across release builds: verify locked Cargo and JavaScript packages, iOS dependencies and downloaded build artifacts, and pinned SHA-256 downloads before use; fail on missing or mismatched integrity. Retain input provenance plus an artifact digest that deployment checks before promotion. Record a successful build and a deliberate mismatch failure for each applicable build path.
 - [ ] Publish node and miner releases with hashes, source provenance, peer diversity and independent sync instructions.
 - [x] Verify that the mainnet pool issues work and accepts shares from the Catecash GPU Miner.
 - [x] Reconcile one mainnet pool payout from accepted shares through miner credits to its on-chain transaction. The project operator confirmed completion on 2026-12-02 Pacific time.
