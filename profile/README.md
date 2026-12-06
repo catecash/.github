@@ -42,7 +42,7 @@ Follow the [public roadmap board](https://github.com/orgs/catecash/projects/1) f
 
 | Roadmap item | Status |
 | --- | --- |
-| iOS app and App Store approval | In Progress |
+| iOS app and App Store approval | Done |
 | Wallet gateway: Zaino reliability and exact balances | Done |
 | Operations, security, and release readiness | Done |
 | Catecash token design and implementation | In Progress |
@@ -55,6 +55,9 @@ Follow the [public roadmap board](https://github.com/orgs/catecash/projects/1) f
 | Catecash mining pool | Todo |
 | Wallet-signed website login and identity | Todo |
 | Typed and validated node-to-node messages | Todo |
+| Track pool miner addresses in known-address monitors | Todo |
+| Looking for volunteer Catecash mining testers | Todo |
+| Catecash iOS version 1.1 submitted — awaiting App Store approval | In Progress |
 
 <!-- ROADMAP:END -->
 
