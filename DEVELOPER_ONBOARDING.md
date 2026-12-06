@@ -8,6 +8,8 @@ Read [README](README.md), [CONTRIBUTING.md](CONTRIBUTING.md), and the public [pr
 
 ## Working with Codex, step by step
 
+Keep each ChatGPT request focused on one outcome. Review the result before sending the next request. Avoid long prompts that bundle unrelated tasks or many instructions.
+
 1. Give Codex one observable outcome: the repository, branch, target network or platform, expected behavior, constraints, and what proves completion. Name affected files or flows when known. Replace vague requests such as “improve the wallet” with a reproducible case or acceptance criteria.
 2. Have Codex inspect the README, local instructions, current branch and `git status --short`, then trace the affected code and tests. It should report findings and an ordered list of small, reviewable steps before editing. Preserve unrelated local changes.
 3. Execute the first step. Make the smallest coherent code and documentation change, then run the narrow check that covers it. Inspect the result and diff before starting the next step. Repeat this implement → check → inspect loop; do not make the whole change in one pass.
