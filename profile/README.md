@@ -76,6 +76,10 @@ Follow the [public roadmap board](https://github.com/orgs/catecash/projects/1) f
 
 Catecash pairs ongoing miner rewards with Equihash proof of work and Zcash-derived privacy features. It runs as an **independent network**. Development continues in public.
 
+## Repositories
+
+Developer utilities use the `utility-[noun]-[verb]` naming convention. See the [repository naming conventions](../docs/REPOSITORY_NAMING.md). The [utility-step-manager](https://github.com/catecash/utility-step-manager) repository records requirements for a future utility that expands tasks into a dependency-aware tree of steps and decisions.
+
 ## Node, token relay, DEX, and wallet
 
 See the [conceptual architecture](../docs/ARCHITECTURE.md) for responsibilities and trust boundaries.
