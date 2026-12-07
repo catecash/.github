@@ -78,7 +78,7 @@ Catecash pairs ongoing miner rewards with Equihash proof of work and Zcash-deriv
 
 ## Repositories
 
-Developer utilities use the `utility-[noun]-[verb]` naming convention. See the [repository naming conventions](../docs/REPOSITORY_NAMING.md). The [utility-step-manager](https://github.com/catecash/utility-step-manager) repository records requirements for a future utility that expands tasks into a dependency-aware tree of steps and decisions.
+Developer utilities use the `utility-[noun]-[verb]` naming convention, with the documented ARM exception. See the [repository naming conventions](../docs/REPOSITORY_NAMING.md). [Action Relationship Management (ARM)](https://github.com/catecash/action-relationship-management) records requirements for a future utility that expands goals into a dependency-aware tree of actions, decisions, and blockers.
 
 ## Node, token relay, DEX, and wallet
 
