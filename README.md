@@ -4,7 +4,7 @@
 
 This repository contains the [Catecash organization profile](profile/README.md) and the artwork used in it. The profile is displayed at [github.com/catecash](https://github.com/catecash).
 
-The [project plan](PROJECT-PLAN.md) tracks completed work, open release gates, and next milestones across the Catecash repositories.
+The [Catecash Roadmap](https://github.com/orgs/catecash/projects/1) tracks completed work, open release gates, and next milestones across the Catecash repositories.
 
 The organization profile summarizes the [public Catecash Roadmap](https://github.com/orgs/catecash/projects/1). The **Refresh public roadmap** workflow updates it daily or on demand from the Actions tab. Run `python3 scripts/sync-roadmap.py` from this repository to preview a refresh locally.
 

@@ -14,8 +14,6 @@
     &nbsp; · &nbsp;
     <a href="https://github.com/orgs/catecash/projects/1">Roadmap</a>
     &nbsp; · &nbsp;
-    <a href="https://github.com/catecash/.github/blob/main/PROJECT-PLAN.md">Project plan</a>
-    &nbsp; · &nbsp;
     <a href="https://x.com/catecash">Follow on X</a>
   </p>
 </div>
@@ -58,6 +56,17 @@ Follow the [public roadmap board](https://github.com/orgs/catecash/projects/1) f
 | Track pool miner addresses in known-address monitors | Todo |
 | Looking for volunteer Catecash mining testers | Todo |
 | Catecash iOS version 1.1 submitted — awaiting App Store approval | In Progress |
+| Devnet CATE-20 creation and transfer GUI validation | Done |
+| Chain consensus, supply, and independent testnet release gates | Todo |
+| Wallet recovery, funded sends, and platform release evidence | Todo |
+| Explorer, gateway, website, and independent service checks | Todo |
+| Release build input integrity and artifact provenance | Todo |
+| CATE-20 Testnet validation and creator launchpad | Todo |
+| CATE to Solana USDC optional market | Todo |
+| Digital asset store catalog, wallet sign-in, and checkout | Todo |
+| Google Cloud and AWS deployment and failover rehearsal | Todo |
+| NFT launchpad Devnet lifecycle | Todo |
+| Paper wallet sticker sample and physical validation | Todo |
 
 <!-- ROADMAP:END -->
 
