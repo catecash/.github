@@ -2,6 +2,8 @@
 
 [Get started with Codex](CODEX.md): installation, credentials, launch, and monitoring.
 
+[Developer best practices](docs/DEVELOPER_BEST_PRACTICES.md) cover task breakdown, coding agent execution, and build/test result handoffs. [Repository naming conventions](docs/REPOSITORY_NAMING.md) are the shared naming reference and will grow as conventions are added.
+
 This repository contains the [Catecash organization profile](profile/README.md) and the artwork used in it. The profile is displayed at [github.com/catecash](https://github.com/catecash).
 
 The [Catecash Roadmap](https://github.com/orgs/catecash/projects/1) tracks completed work, open release gates, and next milestones across the Catecash repositories.
