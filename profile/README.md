@@ -14,6 +14,8 @@
     &nbsp; · &nbsp;
     <a href="https://github.com/orgs/catecash/projects/1">Roadmap</a>
     &nbsp; · &nbsp;
+    <a href="https://github.com/catecash/.github/blob/main/docs/DEVELOPMENT_WORKFLOW.md">Developer workflow</a>
+    &nbsp; · &nbsp;
     <a href="https://x.com/catecash">Follow on X</a>
   </p>
 </div>
