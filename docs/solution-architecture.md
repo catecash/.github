@@ -61,6 +61,10 @@ Describe signing, key ownership, permissions, secret handling, platform rules, a
 
 Describe Devnet, Testnet, and Mainnet topology, service deployment, observability, backup, and recovery.
 
+### Deployment topology
+
+Map where Cate Cash nodes, the private token indexer and public relay API, the DEX, monitoring services, and the operator-controlled action server run on each network. Show their network connections, public and private interfaces, trust and secret boundaries, host ownership, and failure isolation. Keep monitoring and operator actions as separate paths.
+
 ## 11. Quality and release evidence
 
 Define user experience checks, agent flow tests, reliability targets, build integrity, acceptance evidence, and promotion gates.
