@@ -46,7 +46,7 @@ Follow the [public roadmap board](https://github.com/orgs/catecash/projects/1) f
 | Wallet gateway: Zaino reliability and exact balances | Done |
 | Operations, security, and release readiness | Done |
 | Catecash token design and implementation | In Progress |
-| DEX swap for the Catecash token | Todo |
+| CATE-20 standing-offer DEX with native CATE payment | In Progress |
 | Other wallets: Android, desktop, and browser extensions | Todo |
 | Fixed-rate Catecash ↔ Solana Catecoin swap | Todo |
 | Service monitoring and alerting | Todo |
@@ -69,6 +69,15 @@ Follow the [public roadmap board](https://github.com/orgs/catecash/projects/1) f
 | Google Cloud and AWS deployment and failover rehearsal | Todo |
 | NFT launchpad Devnet lifecycle | Todo |
 | Paper wallet sticker sample and physical validation | Todo |
+| iOS DEX wallet signing with wallet-owned transparent keys | Done |
+| Publish catecash-marketplace developer onboarding | Todo |
+| Publish catecash-storefront developer onboarding | Todo |
+| Publish zingo-mobile developer onboarding without unrelated commits | Todo |
+| iOS DEX native call exposure | In Progress |
+| Finish Cate Cash solution architecture | In Progress |
+| Finish Cate Cash solution architecture | Todo |
+| iOS DEX seller flow | In Progress |
+| Document action graph and GitHub project completion workflow | Done |
 
 <!-- ROADMAP:END -->
 
