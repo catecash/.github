@@ -76,7 +76,7 @@ Follow the [public roadmap board](https://github.com/orgs/catecash/projects/1) f
 | iOS DEX native call exposure | In Progress |
 | Finish Cate Cash solution architecture | In Progress |
 | Finish Cate Cash solution architecture | Todo |
-| iOS DEX seller flow | In Progress |
+| iOS DEX seller flow | Done |
 | Document action graph and GitHub project completion workflow | Done |
 
 <!-- ROADMAP:END -->
