@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://catecash.com/">
-    <img src="https://raw.githubusercontent.com/catecash/.github/main/assets/catecash-banner.webp" alt="Catecash illustrated banknote banner with a smiling cat" width="100%">
+    <img src="https://raw.githubusercontent.com/catecash/.github/main/assets/catecash-banner.webp" alt="Cate Cash illustrated banknote banner with a smiling cat" width="100%">
   </a>
 
-  <h1>doge &lt; catecash &gt; coin</h1>
+  <h1>doge &lt; cate cash &gt; coin</h1>
 
   <p><strong>A live, mineable digital currency built for open participation and privacy.</strong></p>
 
@@ -22,19 +22,17 @@
 
 ## Mainnet is live
 
-Catecash mainnet mining has officially started.
+Cate Cash mainnet mining is live.
 
-Network ports are open.
-
-iOS wallet submitted to Apple, awaiting approval.
+The [Cate Cash iOS wallet is available on the App Store](https://apps.apple.com/us/app/catecash/id6838572702).
 
 Browser extension wallet developed.
 
-Cross-chain swaps are next. Or maybe we just chill and let the network grow.
+See the [public roadmap](https://github.com/orgs/catecash/projects/1) for upcoming work, including cross-chain swaps.
 
 **Cate > Doge. Cash > Coin.**
 
-## Catecash roadmap
+## Cate Cash roadmap
 
 Follow the [public roadmap board](https://github.com/orgs/catecash/projects/1) for item details. This summary mirrors the board’s statuses and refreshes daily.
 
@@ -83,7 +81,7 @@ Follow the [public roadmap board](https://github.com/orgs/catecash/projects/1) f
 
 ## The idea
 
-Catecash pairs ongoing miner rewards with Equihash proof of work and Zcash-derived privacy features. It runs as an **independent network**. Development continues in public.
+Cate Cash pairs ongoing miner rewards with Equihash proof of work and Zcash-derived privacy features. It runs as an **independent network**. Development continues in public.
 
 ## Repositories
 
@@ -93,7 +91,7 @@ Developer utilities use the `utility-[noun]-[verb]` naming convention, with the 
 
 See the [conceptual architecture](../docs/ARCHITECTURE.md) for responsibilities and trust boundaries.
 
-![Conceptual Catecash architecture showing an independent node, token indexer and relay, prototype DEX, and user-controlled wallet](../assets/architecture.svg)
+![Conceptual Cate Cash architecture showing an independent node, token indexer and relay, prototype DEX, and user-controlled wallet](../assets/architecture.svg)
 
 The **node** independently validates and serves the native chain and ordinary CATE transactions. It does not depend on the indexer, DEX, or wallet, and never consults token balances to validate blocks. The open-source **token indexer** reads node chain data, interprets OP_RETURN records, excludes invalid token operations from derived balances and counts, and serves token history and indexed-tip freshness. Invalid token records remain in the raw chain transaction. The public read-only **relay API** forwards the indexer's results; it is not itself the token validator. Anyone may run an independent instance.
 
@@ -101,20 +99,20 @@ The **DEX** uses a chosen relay's advisory token view and node chain access to c
 
 <table>
   <tr>
-    <td width="33%" align="center"><img src="https://raw.githubusercontent.com/catecash/.github/main/assets/catecash-2.webp" alt="Catecash two denomination concept artwork" width="100%"><br><strong>Open source</strong><br>Development happens in public.</td>
-    <td width="33%" align="center"><img src="https://raw.githubusercontent.com/catecash/.github/main/assets/catecash-5.webp" alt="Catecash five denomination concept artwork" width="100%"><br><strong>Open participation</strong><br>Mainnet mining is underway.</td>
-    <td width="33%" align="center"><img src="https://raw.githubusercontent.com/catecash/.github/main/assets/catecash-10.webp" alt="Catecash ten denomination concept artwork" width="100%"><br><strong>Privacy</strong><br>Privacy features are part of the project.</td>
+    <td width="33%" align="center"><img src="https://raw.githubusercontent.com/catecash/.github/main/assets/catecash-2.webp" alt="Cate Cash two denomination concept artwork" width="100%"><br><strong>Open source</strong><br>Development happens in public.</td>
+    <td width="33%" align="center"><img src="https://raw.githubusercontent.com/catecash/.github/main/assets/catecash-5.webp" alt="Cate Cash five denomination concept artwork" width="100%"><br><strong>Open participation</strong><br>Mainnet mining is underway.</td>
+    <td width="33%" align="center"><img src="https://raw.githubusercontent.com/catecash/.github/main/assets/catecash-10.webp" alt="Cate Cash ten denomination concept artwork" width="100%"><br><strong>Privacy</strong><br>Privacy features are part of the project.</td>
   </tr>
 </table>
 
-## Find your place in Catecash
+## Find your place in Cate Cash
 
 You do not need to write code, own coins, or use a particular label to take part. Pick a contribution you can sustain, make it visible, and let others check it. These roles can overlap:
 
 | Role | What you can do | A useful first contribution |
 | --- | --- | --- |
 | **Miner** | Run compatible Equihash mining software, verify your node is synced, and submit valid blocks. Mining adds proof of work and participates in block production; rewards are never guaranteed. | Read the [miner getting started guide](https://github.com/catecash/catecash-gpu-miner/blob/main/GETTING_STARTED.md) and report whether the documented setup works on your hardware. The pool implementation is still experimental. |
-| **Node operator** | Run an independent [Catecash Zebra](https://github.com/catecash/zebra) instance, verify chain data yourself, maintain uptime, and share reproducible sync or peer issues. An independent, reachable peer can strengthen network resilience when public peering is available. | Check the [network status and access notes](https://catecash.com/#network-links), then document a successful sync or a specific failure with software version and logs scrubbed of secrets. |
+| **Node operator** | Run an independent [Cate Cash Zebra](https://github.com/catecash/zebra) instance, verify chain data yourself, maintain uptime, and share reproducible sync or peer issues. An independent, reachable peer can strengthen network resilience when public peering is available. | Check the [network status and access notes](https://catecash.com/#network-links), then document a successful sync or a specific failure with software version and logs scrubbed of secrets. |
 | **Developer and reviewer** | Improve the node, wallets, explorer, indexer, tests, documentation, and build process. Review consensus and security changes carefully before they are used on mainnet. | Choose a repository from the [project map](https://catecash.com/agents/), reproduce an issue, and open a focused issue or pull request with test results. |
 | **Community member, educator, or tester** | Welcome newcomers, answer questions using current documentation, translate or clarify instructions, test wallet flows, and report confusing or inaccessible steps. | Try one documented task, then submit the exact step, device or browser, expected result, and actual result where the instructions break down. Never post a seed phrase or private key. |
 | **Seller or payment integrator** | Explore how to price goods or services in CATE, test payment and refund flows, and document what a customer needs to verify before paying. | Test an end-to-end flow on a supported test network and share the results. Check wallet capabilities before accepting live payments; browser wallet mainnet sending is currently disabled. |
@@ -125,9 +123,9 @@ People with schizophrenia or bipolar disorder, autistic people, and people with 
 
 ## Build in public
 
-The [Catecash Zebra fork](https://github.com/catecash/zebra) is part of the public source code. The iOS wallet is awaiting Apple's approval, and a browser extension wallet has been developed. Cross-chain swaps are a possible next step as the network grows.
+The [Cate Cash Zebra fork](https://github.com/catecash/zebra) is part of the public source code. The [iOS wallet is available on the App Store](https://apps.apple.com/us/app/catecash/id6838572702), and a browser extension wallet has been developed. Cross-chain swaps are tracked on the public roadmap.
 
-Catecash is independent and is not affiliated with or endorsed by Dogecoin, the Zcash Foundation, or Electric Coin Company. Applicable upstream licenses and attribution are preserved in the development repositories.
+Cate Cash is independent and is not affiliated with or endorsed by Dogecoin, the Zcash Foundation, or Electric Coin Company. Applicable upstream licenses and attribution are preserved in the development repositories.
 
 <p align="center">
   <a href="https://catecash.com/"><strong>catecash.com</strong></a>
