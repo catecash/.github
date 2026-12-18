@@ -55,7 +55,7 @@ Follow the [public roadmap board](https://github.com/orgs/catecash/projects/1) f
 | Typed and validated node-to-node messages | Todo |
 | Track pool miner addresses in known-address monitors | Todo |
 | Looking for volunteer Catecash mining testers | Todo |
-| Catecash iOS version 1.1 submitted — awaiting App Store approval | In Progress |
+| Catecash iOS v1.1 approved and published | Done |
 | Devnet CATE-20 creation and transfer GUI validation | Done |
 | Chain consensus, supply, and independent testnet release gates | Todo |
 | Wallet recovery, funded sends, and platform release evidence | Todo |
