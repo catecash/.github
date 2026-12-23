@@ -76,6 +76,26 @@ Follow the [public roadmap board](https://github.com/orgs/catecash/projects/1) f
 | Finish Cate Cash solution architecture | Todo |
 | iOS DEX seller flow | Done |
 | Document action graph and GitHub project completion workflow | Done |
+| Hard Cate Cash | Todo |
+| Hard Cate Cash: select Zebra baseline and activation rule | Todo |
+| Hard Cate Cash: specify independent chain identity | Todo |
+| Hard Cate Cash: implement isolated Zebra network identity | Todo |
+| Hard Cate Cash: agree node and wallet signing domain and replay protection | Todo |
+| Hard Cate Cash: integrate Zaino, wallets, explorer, and RPC defaults | Todo |
+| Hard Cate Cash: configure miners and network services | Todo |
+| Hard Cate Cash: run independent multi-node testnet acceptance suite | Todo |
+| Hard Cate Cash: independent review and reproducible release | Todo |
+| Hard Cate Cash: publish public testnet and operator launch plan | Todo |
+| Hard Cate Cash | Todo |
+| Hard Cate Cash / 01 — select Zebra baseline and activation rule | Todo |
+| Hard Cate Cash / 02 — specify independent chain identity | Todo |
+| Hard Cate Cash / 03 — implement isolated Zebra network identity | Todo |
+| Hard Cate Cash / 04 — agree node and wallet signing domain and replay protection | Todo |
+| Hard Cate Cash / 05 — integrate Zaino, wallets, explorer, and RPC defaults | Todo |
+| Hard Cate Cash / 06 — configure miners and network services | Todo |
+| Hard Cate Cash / 07 — run independent multi-node testnet acceptance suite | Todo |
+| Hard Cate Cash / 08 — independent review and reproducible release | Todo |
+| Hard Cate Cash / 09 — publish public testnet and operator launch plan | Todo |
 
 <!-- ROADMAP:END -->
 
